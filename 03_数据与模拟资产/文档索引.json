@@ -1,0 +1,222 @@
+[
+  {
+    "id": "HR-001",
+    "path": "03_数据与模拟资产/模拟文档/HR-001.md",
+    "title": "员工考勤与休假管理制度",
+    "dept": "人力资源部",
+    "role": "人力资源",
+    "version": "V3.2",
+    "date": "2025-03-01",
+    "owner": "HRBP",
+    "level": "internal"
+  },
+  {
+    "id": "HR-002",
+    "path": "03_数据与模拟资产/模拟文档/HR-002.md",
+    "title": "绩效考核管理办法",
+    "dept": "人力资源部",
+    "role": "人力资源",
+    "version": "V2.5",
+    "date": "2025-06-15",
+    "owner": "绩效组",
+    "level": "internal"
+  },
+  {
+    "id": "HR-003",
+    "path": "03_数据与模拟资产/模拟文档/HR-003.md",
+    "title": "招聘与录用流程规范",
+    "dept": "人力资源部",
+    "role": "人力资源",
+    "version": "V2.0",
+    "date": "2024-11-20",
+    "owner": "招聘组",
+    "level": "internal"
+  },
+  {
+    "id": "HR-004",
+    "path": "03_数据与模拟资产/模拟文档/HR-004.md",
+    "title": "薪酬发放与调整说明",
+    "dept": "人力资源部",
+    "role": "人力资源",
+    "version": "V1.8",
+    "date": "2025-01-10",
+    "owner": "薪酬组",
+    "level": "confidential"
+  },
+  {
+    "id": "FIN-001",
+    "path": "03_数据与模拟资产/模拟文档/FIN-001.md",
+    "title": "费用报销管理制度",
+    "dept": "财务部",
+    "role": "财务",
+    "version": "V4.1",
+    "date": "2025-05-01",
+    "owner": "财务共享中心",
+    "level": "internal"
+  },
+  {
+    "id": "FIN-002",
+    "path": "03_数据与模拟资产/模拟文档/FIN-002.md",
+    "title": "差旅费管理办法",
+    "dept": "财务部",
+    "role": "财务",
+    "version": "V3.0",
+    "date": "2025-02-18",
+    "owner": "财务共享中心",
+    "level": "internal"
+  },
+  {
+    "id": "FIN-003",
+    "path": "03_数据与模拟资产/模拟文档/FIN-003.md",
+    "title": "预算编制与执行办法",
+    "dept": "财务部",
+    "role": "财务",
+    "version": "V2.2",
+    "date": "2024-12-05",
+    "owner": "预算管理组",
+    "level": "internal"
+  },
+  {
+    "id": "FIN-004",
+    "path": "03_数据与模拟资产/模拟文档/FIN-004.md",
+    "title": "付款审批流程规范",
+    "dept": "财务部",
+    "role": "财务",
+    "version": "V2.7",
+    "date": "2025-04-12",
+    "owner": "资金组",
+    "level": "internal"
+  },
+  {
+    "id": "ADM-001",
+    "path": "03_数据与模拟资产/模拟文档/ADM-001.md",
+    "title": "办公用品与资产管理",
+    "dept": "行政部",
+    "role": "行政",
+    "version": "V1.9",
+    "date": "2024-10-08",
+    "owner": "行政部",
+    "level": "internal"
+  },
+  {
+    "id": "ADM-002",
+    "path": "03_数据与模拟资产/模拟文档/ADM-002.md",
+    "title": "会议室使用管理",
+    "dept": "行政部",
+    "role": "行政",
+    "version": "V1.5",
+    "date": "2024-09-15",
+    "owner": "行政部",
+    "level": "internal"
+  },
+  {
+    "id": "ADM-003",
+    "path": "03_数据与模拟资产/模拟文档/ADM-003.md",
+    "title": "印章使用管理制度",
+    "dept": "行政部",
+    "role": "行政",
+    "version": "V3.1",
+    "date": "2025-01-20",
+    "owner": "法务与行政部",
+    "level": "confidential"
+  },
+  {
+    "id": "IT-001",
+    "path": "03_数据与模拟资产/模拟文档/IT-001.md",
+    "title": "账号与权限管理规范",
+    "dept": "信息技术部",
+    "role": "IT",
+    "version": "V3.3",
+    "date": "2025-04-01",
+    "owner": "IT运维",
+    "level": "internal"
+  },
+  {
+    "id": "IT-002",
+    "path": "03_数据与模拟资产/模拟文档/IT-002.md",
+    "title": "信息安全管理制度",
+    "dept": "信息技术部",
+    "role": "IT",
+    "version": "V4.0",
+    "date": "2025-05-20",
+    "owner": "信息安全组",
+    "level": "confidential"
+  },
+  {
+    "id": "IT-003",
+    "path": "03_数据与模拟资产/模拟文档/IT-003.md",
+    "title": "设备借用与归还流程",
+    "dept": "信息技术部",
+    "role": "IT",
+    "version": "V1.6",
+    "date": "2024-08-30",
+    "owner": "IT服务台",
+    "level": "internal"
+  },
+  {
+    "id": "LEG-001",
+    "path": "03_数据与模拟资产/模拟文档/LEG-001.md",
+    "title": "合同审批与管理流程",
+    "dept": "法务部",
+    "role": "法务",
+    "version": "V3.0",
+    "date": "2025-03-10",
+    "owner": "法务部",
+    "level": "internal"
+  },
+  {
+    "id": "LEG-002",
+    "path": "03_数据与模拟资产/模拟文档/LEG-002.md",
+    "title": "保密协议管理办法",
+    "dept": "法务部",
+    "role": "法务",
+    "version": "V2.1",
+    "date": "2024-11-25",
+    "owner": "法务部",
+    "level": "confidential"
+  },
+  {
+    "id": "LEG-003",
+    "path": "03_数据与模拟资产/模拟文档/LEG-003.md",
+    "title": "合规举报处理规范",
+    "dept": "法务部",
+    "role": "法务",
+    "version": "V1.4",
+    "date": "2024-07-12",
+    "owner": "合规部",
+    "level": "internal"
+  },
+  {
+    "id": "OPS-001",
+    "path": "03_数据与模拟资产/模拟文档/OPS-001.md",
+    "title": "客户投诉处理规范",
+    "dept": "客服中心",
+    "role": "运营",
+    "version": "V3.5",
+    "date": "2025-06-01",
+    "owner": "客服中心",
+    "level": "internal"
+  },
+  {
+    "id": "OPS-002",
+    "path": "03_数据与模拟资产/模拟文档/OPS-002.md",
+    "title": "工单处理与升级流程",
+    "dept": "客服中心",
+    "role": "运营",
+    "version": "V2.8",
+    "date": "2025-02-28",
+    "owner": "客服中心",
+    "level": "internal"
+  },
+  {
+    "id": "OPS-003",
+    "path": "03_数据与模拟资产/模拟文档/OPS-003.md",
+    "title": "数据导出审批规范",
+    "dept": "数据中心",
+    "role": "运营",
+    "version": "V2.0",
+    "date": "2025-04-18",
+    "owner": "数据中心",
+    "level": "confidential"
+  }
+]

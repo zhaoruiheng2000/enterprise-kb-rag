@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="360" viewBox="0 0 820 360" font-family="Microsoft YaHei,sans-serif" font-size="14">
+<rect width="820" height="360" fill="#fafafa"/>
+<text x="20" y="30" font-size="18" font-weight="bold" fill="#222">拒答 / 转人工状态（模拟）</text>
+<g>
+<rect x="40" y="80" width="120" height="40" rx="8" fill="#fff" stroke="#4a90d9" stroke-width="1.5"/>
+<text x="100" y="105" text-anchor="middle" fill="#333">待判定</text>
+<rect x="260" y="50" width="150" height="40" rx="8" fill="#ffebee" stroke="#e57373" stroke-width="1.5"/>
+<text x="335" y="75" text-anchor="middle" fill="#c62828">拒答 reject</text>
+<rect x="260" y="140" width="150" height="40" rx="8" fill="#fff3e0" stroke="#ff9800" stroke-width="1.5"/>
+<text x="335" y="165" text-anchor="middle" fill="#e65100">转人工 escalate</text>
+<rect x="500" y="50" width="140" height="40" rx="8" fill="#fff" stroke="#4a90d9" stroke-width="1.5"/>
+<text x="570" y="75" text-anchor="middle" fill="#333">提供相关问题</text>
+<rect x="500" y="140" width="140" height="40" rx="8" fill="#fff" stroke="#4a90d9" stroke-width="1.5"/>
+<text x="570" y="165" text-anchor="middle" fill="#333">排队中</text>
+<rect x="680" y="140" width="120" height="40" rx="8" fill="#fff" stroke="#4a90d9" stroke-width="1.5"/>
+<text x="740" y="165" text-anchor="middle" fill="#333">人工接入</text>
+<rect x="680" y="250" width="120" height="40" rx="8" fill="#e8f5e9" stroke="#4caf50" stroke-width="1.5"/>
+<text x="740" y="275" text-anchor="middle" fill="#2e7d32">结束</text>
+</g>
+<g stroke="#888" stroke-width="1.5" fill="none" marker-end="url(#a)">
+<path d="M160 95 q60 0 100 -20"/><path d="M160 105 q60 0 100 50" stroke="#e90"/>
+<path d="M410 70 h90"/><path d="M410 160 h90"/><path d="M640 160 h40"/>
+<path d="M740 180 v70"/>
+<path d="M335 90 v-30 h345 v190" stroke="#ccc"/>
+</g>
+<g font-size="12" fill="#666"><text x="180" y="70" fill="#c66">无依据/越权</text><text x="180" y="140" fill="#e90">敏感/争议</text></g>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#888"/></marker></defs>
+<text x="20" y="340" font-size="12" fill="#888">系统降级（索引不可用/FTS5故障）统一进入转人工</text>
+</svg>

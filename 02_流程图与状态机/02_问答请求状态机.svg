@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" font-family="Microsoft YaHei,sans-serif" font-size="14">
+<rect width="900" height="560" fill="#fafafa"/>
+<text x="20" y="30" font-size="18" font-weight="bold" fill="#222">问答请求状态流转（模拟）</text>
+<g>
+<rect x="40" y="60" width="120" height="36" rx="18" fill="#fff" stroke="#4a90d9" stroke-width="1.5"/>
+<text x="100" y="83" text-anchor="middle" fill="#333">接收问题</text>
+<rect x="220" y="60" width="120" height="36" rx="18" fill="#fff" stroke="#4a90d9" stroke-width="1.5"/>
+<text x="280" y="83" text-anchor="middle" fill="#333">参数校验</text>
+<rect x="400" y="60" width="120" height="36" rx="18" fill="#fff" stroke="#4a90d9" stroke-width="1.5"/>
+<text x="460" y="83" text-anchor="middle" fill="#333">预检</text>
+<rect x="580" y="60" width="120" height="36" rx="18" fill="#fff" stroke="#4a90d9" stroke-width="1.5"/>
+<text x="640" y="83" text-anchor="middle" fill="#333">权限过滤</text>
+<rect x="760" y="60" width="110" height="36" rx="18" fill="#fff" stroke="#4a90d9" stroke-width="1.5"/>
+<text x="815" y="83" text-anchor="middle" fill="#333">召回</text>
+
+<rect x="760" y="180" width="110" height="36" rx="18" fill="#fff" stroke="#4a90d9" stroke-width="1.5"/>
+<text x="815" y="203" text-anchor="middle" fill="#333">重排</text>
+<rect x="580" y="180" width="120" height="36" rx="18" fill="#fff" stroke="#4a90d9" stroke-width="1.5"/>
+<text x="640" y="203" text-anchor="middle" fill="#333">阈值判定</text>
+<rect x="400" y="180" width="120" height="36" rx="18" fill="#fff" stroke="#4a90d9" stroke-width="1.5"/>
+<text x="460" y="203" text-anchor="middle" fill="#333">生成答案</text>
+<rect x="220" y="180" width="120" height="36" rx="18" fill="#fff" stroke="#4a90d9" stroke-width="1.5"/>
+<text x="280" y="203" text-anchor="middle" fill="#333">生成后复核</text>
+<rect x="40" y="180" width="120" height="36" rx="18" fill="#e8f5e9" stroke="#4caf50" stroke-width="1.5"/>
+<text x="100" y="203" text-anchor="middle" fill="#2e7d32">完成</text>
+
+<rect x="220" y="320" width="150" height="36" rx="18" fill="#ffebee" stroke="#e57373" stroke-width="1.5"/>
+<text x="295" y="343" text-anchor="middle" fill="#c62828">拒答 reject</text>
+<rect x="450" y="320" width="150" height="36" rx="18" fill="#fff3e0" stroke="#ff9800" stroke-width="1.5"/>
+<text x="525" y="343" text-anchor="middle" fill="#e65100">转人工 escalate</text>
+</g>
+<g stroke="#888" stroke-width="1.5" fill="none" marker-end="url(#a)">
+<path d="M160 78 h60"/><path d="M340 78 h60"/><path d="M520 78 h60"/><path d="M700 78 h60"/>
+<path d="M815 96 v84"/><path d="M760 198 h-120"/><path d="M580 198 h-120"/><path d="M400 198 h-120"/><path d="M220 198 h-60"/>
+<path d="M280 96 v180 q0 44 15 44" stroke="#c66"/>
+<path d="M460 96 v180 q0 44 -45 44" stroke="#c66"/>
+<path d="M640 96 v180 q0 44 -115 44" stroke="#e90"/>
+</g>
+<g font-size="12" fill="#666">
+<text x="170" y="70">非空</text><text x="350" y="70">正常</text><text x="530" y="70">正常</text>
+<text x="300" y="160" fill="#c66">低分/越权</text><text x="440" y="160" fill="#c66">无依据</text><text x="600" y="160" fill="#e90">敏感</text>
+</g>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#888"/></marker></defs>
+<text x="20" y="540" font-size="12" fill="#888">对应代码：rag_core.py::answer()；三态 answer / reject / escalate</text>
+</svg>

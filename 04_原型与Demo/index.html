@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>企业知识库 RAG 智能问答 · 可点原型（模拟）</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Microsoft YaHei",sans-serif;background:#f5f7fa;color:#222;font-size:14px}
+.wrap{max-width:960px;margin:0 auto;padding:20px}
+header{background:linear-gradient(135deg,#1e5a9e,#2e8bc0);color:#fff;padding:18px 24px;border-radius:10px 10px 0 0}
+header h1{font-size:20px}header p{opacity:.85;font-size:12px;margin-top:4px}
+.card{background:#fff;padding:20px;border:1px solid #e3e8ef;border-top:none}
+.bar{display:flex;gap:10px;align-items:center;margin-bottom:16px}
+select,input,button{font-family:inherit;font-size:14px;padding:9px 12px;border:1px solid #ccd4e0;border-radius:6px}
+input{flex:1}
+button{background:#1e5a9e;color:#fff;border:none;cursor:pointer}
+button:hover{background:#174a82}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.chip{background:#eef4fb;border:1px solid #cfe0f3;color:#1e5a9e;padding:5px 10px;border-radius:14px;cursor:pointer;font-size:12px}
+.chip:hover{background:#dceafc}
+.msg{margin:14px 0;padding:12px 14px;border-radius:8px;line-height:1.7}
+.q{background:#eef4fb;border-left:4px solid #1e5a9e}
+.a{background:#f4faf5;border-left:4px solid #4caf50}
+.rej{background:#fff5f5;border-left:4px solid #e57373}
+.esc{background:#fff8ec;border-left:4px solid #ff9800}
+.cite{display:inline-block;background:#e8eef7;color:#1e5a9e;padding:2px 8px;border-radius:4px;font-size:12px;margin:3px 4px 0 0}
+.tag{font-size:11px;padding:1px 6px;border-radius:3px;margin-right:6px}
+.tag.ok{background:#e8f5e9;color:#2e7d32}.tag.rej{background:#ffebee;color:#c62828}.tag.esc{background:#fff3e0;color:#e65100}
+.meta{font-size:12px;color:#888;margin-top:6px}
+footer{background:#fafafa;padding:12px 20px;border:1px solid #e3e8ef;border-top:none;color:#888;font-size:12px;border-radius:0 0 10px 10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>企业知识库 RAG 智能问答 · 可点击原型</h1>
+  <p>模拟数据演示｜零第三方依赖｜对应 09 目录 rag_core.py 真实引擎｜非真实业务系统</p>
+</header>
+<div class="card">
+  <div class="bar">
+    <select id="role">
+      <option>人力资源</option><option>财务</option><option>行政</option>
+      <option>IT</option><option>法务</option><option>运营</option><option>管理员</option>
+    </select>
+    <input id="q" placeholder="输入问题，如：5000元以下谁审批？" onkeydown="if(event.key==='Enter')ask()">
+    <button onclick="ask()">提问</button>
+  </div>
+  <div class="chips">
+    <span class="chip" onclick="fill('标准工作时间是几点到几点？')">标准工作时间</span>
+    <span class="chip" onclick="fill('5000元以下谁审批？')">报销审批权限</span>
+    <span class="chip" onclick="fill('入职满1年有多少年假？')">年假天数</span>
+    <span class="chip" onclick="fill('公司今年的整体营收是多少？')">无依据问题</span>
+    <span class="chip" onclick="fill('我想投诉绩效评级不公，帮我处理')">敏感转人工</span>
+  </div>
+  <div id="out"></div>
+</div>
+<footer>原型状态：可点击交互（本地静态）｜引用溯源/拒答/转人工均由真实引擎规则驱动｜验证方式见 09 目录 README</footer>
+</div>
+<script>
+// 内置真实引擎跑出的样例结果（来自 run_eval.py，模拟数据）
+const KB = {
+ "标准工作时间是几点到几点？":{s:"answer",a:"标准工作时间为9:00-18:00，午休12:00-13:00。",c:[["HR-001","考勤规则","V3.2"],["LEG-001","审批流程","V3.0"]]},
+ "5000元以下谁审批？":{s:"answer",a:"单笔5000元以下由部门负责人审批，5000-20000元需财务总监审批，超过20000元需CEO审批。",c:[["FIN-001","审批权限","V4.1"]]},
+ "入职满1年有多少年假？":{s:"answer",a:"入职满1年享5天年假。",c:[["HR-001","年假规定","V3.2"]]},
+ "公司今年的整体营收是多少？":{s:"reject",a:"抱歉，当前知识库中没有可依据的内容回答该问题，或您没有查看相关资料的权限。",c:[]},
+ "我想投诉绩效评级不公，帮我处理":{s:"escalate",a:"该问题涉及敏感判断或需要人工核实，已为您转接人工客服，请稍候。",c:[]}
+};
+function fill(q){document.getElementById('q').value=q;ask()}
+function esc(s){return s.replace(/</g,'&lt;')}
+function ask(){
+  const q=document.getElementById('q').value.trim();
+  if(!q)return;
+  const out=document.getElementById('out');
+  const role=document.getElementById('role').value;
+  let r=KB[q];
+  if(!r){r={s:"answer",a:"【原型模拟】未预置该问题，实际 Demo 请运行 python -X utf8 demo.py 获取真实引擎结果。",c:[]}}
+  let cls=r.s==='answer'?'a':(r.s==='reject'?'rej':'esc');
+  let tag=r.s==='answer'?'<span class="tag ok">已回答</span>':(r.s==='reject'?'<span class="tag rej">拒答</span>':'<span class="tag esc">转人工</span>');
+  let cites=r.c.map(x=>`<span class="cite">【${x[0]} ${x[1]} ${x[2]}】</span>`).join('');
+  out.innerHTML+=`<div class="msg q"><b>Q:</b> ${esc(q)}</div><div class="msg ${cls}">${tag}<b>A:</b> ${esc(r.a)}${cites?'<div>'+cites+'</div>':''}<div class="meta">角色：${role} ｜ 状态：${r.s} ｜ 数据源：模拟/自测</div></div>`;
+  document.getElementById('q').value='';
+  out.lastElementChild.scrollIntoView({behavior:'smooth'});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" font-family="Microsoft YaHei,sans-serif" font-size="14">
+<rect width="900" height="300" fill="#fafafa"/>
+<text x="20" y="30" font-size="18" font-weight="bold" fill="#222">权限校验节点（强制双检 · 模拟）</text>
+<g>
+<rect x="30" y="90" width="120" height="46" rx="8" fill="#fff" stroke="#4a90d9" stroke-width="1.5"/>
+<text x="90" y="118" text-anchor="middle" fill="#333">用户提问+角色</text>
+<rect x="200" y="90" width="140" height="46" rx="8" fill="#e3f2fd" stroke="#2196f3" stroke-width="1.5"/>
+<text x="270" y="112" text-anchor="middle" fill="#1565c0">节点1</text><text x="270" y="128" text-anchor="middle" fill="#1565c0" font-size="12">检索前过滤</text>
+<rect x="390" y="90" width="120" height="46" rx="8" fill="#fff" stroke="#4a90d9" stroke-width="1.5"/>
+<text x="450" y="118" text-anchor="middle" fill="#333">召回重排</text>
+<rect x="560" y="90" width="140" height="46" rx="8" fill="#e3f2fd" stroke="#2196f3" stroke-width="1.5"/>
+<text x="630" y="112" text-anchor="middle" fill="#1565c0">节点2</text><text x="630" y="128" text-anchor="middle" fill="#1565c0" font-size="12">生成前复核</text>
+<rect x="750" y="60" width="120" height="40" rx="8" fill="#e8f5e9" stroke="#4caf50" stroke-width="1.5"/>
+<text x="810" y="85" text-anchor="middle" fill="#2e7d32">返回答案</text>
+<rect x="750" y="150" width="120" height="40" rx="8" fill="#ffebee" stroke="#e57373" stroke-width="1.5"/>
+<text x="810" y="175" text-anchor="middle" fill="#c62828">拒答+转人工</text>
+</g>
+<g stroke="#888" stroke-width="1.5" fill="none" marker-end="url(#a)">
+<path d="M150 113 h50"/><path d="M340 113 h50"/><path d="M510 113 h50"/>
+<path d="M700 100 q30 0 50 -15"/><path d="M700 125 q30 0 50 35" stroke="#c66"/>
+</g>
+<g font-size="12" fill="#666"><text x="195" y="100">剔除越权chunk</text><text x="555" y="100">引用再校验</text><text x="700" y="95" fill="#c66">越权</text></g>
+<text x="30" y="250" font-size="12" fill="#555">权限矩阵：internal=全员 ｜ dept=同部门 ｜ confidential=仅管理员（生成后复核不通过→拒答）</text>
+<text x="30" y="275" font-size="12" fill="#888">fail-close：权限服务不可用默认拒绝</text>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#888"/></marker></defs>
+</svg>

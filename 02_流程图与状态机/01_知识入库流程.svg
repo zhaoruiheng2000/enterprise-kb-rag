@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520" font-family="Microsoft YaHei,sans-serif" font-size="14">
+<rect width="760" height="520" fill="#fafafa"/>
+<text x="20" y="30" font-size="18" font-weight="bold" fill="#222">知识入库流程（模拟）</text>
+<g fill="#fff" stroke="#4a90d9" stroke-width="1.5">
+<rect x="300" y="50" width="160" height="34" rx="6"/><rect x="300" y="110" width="160" height="34" rx="6"/>
+<rect x="300" y="170" width="160" height="34" rx="6"/><rect x="300" y="230" width="160" height="34" rx="6"/>
+<rect x="300" y="290" width="160" height="34" rx="6"/><rect x="300" y="350" width="160" height="34" rx="6"/>
+<rect x="300" y="410" width="160" height="34" rx="6"/><rect x="300" y="470" width="160" height="34" rx="6"/>
+</g>
+<g fill="#333" text-anchor="middle">
+<text x="380" y="72">采集文档</text><text x="380" y="132">元数据齐全?</text>
+<text x="380" y="192">sha256去重</text><text x="380" y="252">按##切分chunk</text>
+<text x="380" y="312">继承标签+权限</text><text x="380" y="372">写FTS5索引</text>
+<text x="380" y="432">抽检10条</text><text x="380" y="492">上线+review_date</text>
+</g>
+<g stroke="#888" stroke-width="1.5" fill="none" marker-end="url(#a)">
+<path d="M380 84 v26"/><path d="M380 144 v26"/><path d="M380 204 v26"/>
+<path d="M380 264 v26"/><path d="M380 324 v26"/><path d="M380 384 v26"/><path d="M380 444 v26"/>
+<path d="M460 127 h120 v300 h-120" stroke="#c66"/>
+</g>
+<g fill="#c66" font-size="12"><text x="500" y="130">否→退回补充</text><text x="490" y="290">不通过→退回</text></g>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#888"/></marker></defs>
+<text x="20" y="510" font-size="12" fill="#888">过期未复核 → expired下线；版本更新 → 旧版deprecated（90天后移除）</text>
+</svg>

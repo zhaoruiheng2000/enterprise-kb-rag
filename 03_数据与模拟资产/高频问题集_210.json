@@ -1,0 +1,2112 @@
+[
+  {
+    "qid": "Q001",
+    "question": "标准工作时间是几点到几点？",
+    "expected_answer": "9:00-18:00，午休12:00-13:00。",
+    "doc_id": "HR-001",
+    "section": "考勤规则",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q002",
+    "question": "当月迟到几次会扣全勤奖？",
+    "expected_answer": "累计3次迟到扣减当月全勤奖。",
+    "doc_id": "HR-001",
+    "section": "考勤规则",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q003",
+    "question": "事假需要提前多久申请？",
+    "expected_answer": "提前1个工作日提交申请。",
+    "doc_id": "HR-001",
+    "section": "请假流程",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q004",
+    "question": "请3天以上事假谁审批？",
+    "expected_answer": "需部门负责人审批；3天以内由直属主管审批。",
+    "doc_id": "HR-001",
+    "section": "请假流程",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q005",
+    "question": "病假需要什么材料？",
+    "expected_answer": "需提供二级及以上医院证明。",
+    "doc_id": "HR-001",
+    "section": "请假流程",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q006",
+    "question": "入职满1年有多少年假？",
+    "expected_answer": "5天。",
+    "doc_id": "HR-001",
+    "section": "年假规定",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q007",
+    "question": "入职满10年有多少年假？",
+    "expected_answer": "15天。",
+    "doc_id": "HR-001",
+    "section": "年假规定",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q008",
+    "question": "年假最多可跨年结转几天？",
+    "expected_answer": "最多结转5天。",
+    "doc_id": "HR-001",
+    "section": "年假规定",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q009",
+    "question": "迟到多少分钟记一次迟到？",
+    "expected_answer": "超过15分钟记迟到一次。",
+    "doc_id": "HR-001",
+    "section": "考勤规则",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q010",
+    "question": "年假没休完可以结转吗？",
+    "expected_answer": "可以，最多跨年结转5天，原则上当年休完。",
+    "doc_id": "HR-001",
+    "section": "年假规定",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q011",
+    "question": "绩效多久考核一次？",
+    "expected_answer": "按季度考核，每年4次。",
+    "doc_id": "HR-002",
+    "section": "考核周期",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q012",
+    "question": "考核结果几天内完成？",
+    "expected_answer": "季度结束后10个工作日内完成自评与上级评分。",
+    "doc_id": "HR-002",
+    "section": "考核周期",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q013",
+    "question": "绩效等级有几档？",
+    "expected_answer": "S/A/B/C/D五档。",
+    "doc_id": "HR-002",
+    "section": "等级分布",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q014",
+    "question": "绩效B档占比多少？",
+    "expected_answer": "60%。",
+    "doc_id": "HR-002",
+    "section": "等级分布",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q015",
+    "question": "绩效S档占比多少？",
+    "expected_answer": "10%。",
+    "doc_id": "HR-002",
+    "section": "等级分布",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q016",
+    "question": "绩效D档占比多少？",
+    "expected_answer": "2%。",
+    "doc_id": "HR-002",
+    "section": "等级分布",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q017",
+    "question": "对绩效结果有异议怎么办？",
+    "expected_answer": "结果公布后5个工作日内向HRBP提交书面申诉。",
+    "doc_id": "HR-002",
+    "section": "申诉机制",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q018",
+    "question": "申诉期限是几个工作日？",
+    "expected_answer": "5个工作日。",
+    "doc_id": "HR-002",
+    "section": "申诉机制",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q019",
+    "question": "谁负责受理绩效申诉？",
+    "expected_answer": "HRBP。",
+    "doc_id": "HR-002",
+    "section": "申诉机制",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q020",
+    "question": "考核等级中A占多少？",
+    "expected_answer": "20%。",
+    "doc_id": "HR-002",
+    "section": "等级分布",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q021",
+    "question": "招聘需求需要谁审批？",
+    "expected_answer": "部门负责人与HRD双重审批。",
+    "doc_id": "HR-003",
+    "section": "需求审批",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q022",
+    "question": "普通岗位至少几轮面试？",
+    "expected_answer": "不少于2轮。",
+    "doc_id": "HR-003",
+    "section": "面试轮次",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q023",
+    "question": "管理岗位至少几轮面试？",
+    "expected_answer": "不少于3轮。",
+    "doc_id": "HR-003",
+    "section": "面试轮次",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q024",
+    "question": "面试必须包含哪一轮？",
+    "expected_answer": "必须包含HR面试。",
+    "doc_id": "HR-003",
+    "section": "面试轮次",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q025",
+    "question": "发Offer前要做什么？",
+    "expected_answer": "完成背景调查。",
+    "doc_id": "HR-003",
+    "section": "录用审批",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q026",
+    "question": "薪资超预算多少要报CEO？",
+    "expected_answer": "超出预算20%。",
+    "doc_id": "HR-003",
+    "section": "录用审批",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q027",
+    "question": "招聘需求谁可以提交？",
+    "expected_answer": "用人部门。",
+    "doc_id": "HR-003",
+    "section": "需求审批",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q028",
+    "question": "谁做最终录用审批（超预算时）？",
+    "expected_answer": "CEO。",
+    "doc_id": "HR-003",
+    "section": "录用审批",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q029",
+    "question": "背景调查在什么阶段做？",
+    "expected_answer": "发出Offer前。",
+    "doc_id": "HR-003",
+    "section": "录用审批",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q030",
+    "question": "启动招聘的前置条件是什么？",
+    "expected_answer": "招聘需求经部门负责人与HRD双重审批。",
+    "doc_id": "HR-003",
+    "section": "需求审批",
+    "role": "人力资源",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q031",
+    "question": "工资每月几号发放？",
+    "expected_answer": "每月15日发放，遇节假日提前。",
+    "doc_id": "HR-004",
+    "section": "发放时间",
+    "role": "人力资源",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q032",
+    "question": "节假日工资发放如何调整？",
+    "expected_answer": "提前至最近工作日。",
+    "doc_id": "HR-004",
+    "section": "发放时间",
+    "role": "人力资源",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q033",
+    "question": "年度调薪窗口在几月？",
+    "expected_answer": "每年4月。",
+    "doc_id": "HR-004",
+    "section": "调薪窗口",
+    "role": "人力资源",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q034",
+    "question": "4月之外可以申请调薪吗？",
+    "expected_answer": "原则上不受理。",
+    "doc_id": "HR-004",
+    "section": "调薪窗口",
+    "role": "人力资源",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q035",
+    "question": "薪酬信息可以告诉同事吗？",
+    "expected_answer": "不可以，属公司机密，违者按违纪处理。",
+    "doc_id": "HR-004",
+    "section": "保密要求",
+    "role": "人力资源",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q036",
+    "question": "薪酬信息披露违规如何处理？",
+    "expected_answer": "按违纪处理。",
+    "doc_id": "HR-004",
+    "section": "保密要求",
+    "role": "人力资源",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q037",
+    "question": "工资发放日遇周末怎么办？",
+    "expected_answer": "提前至最近工作日。",
+    "doc_id": "HR-004",
+    "section": "发放时间",
+    "role": "人力资源",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q038",
+    "question": "调薪申请一般什么时候受理？",
+    "expected_answer": "每年4月年度调薪窗口。",
+    "doc_id": "HR-004",
+    "section": "调薪窗口",
+    "role": "人力资源",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q039",
+    "question": "薪酬信息的密级是什么？",
+    "expected_answer": "公司机密（confidential）。",
+    "doc_id": "HR-004",
+    "section": "保密要求",
+    "role": "人力资源",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q040",
+    "question": "谁负责薪酬发放？",
+    "expected_answer": "薪酬组。",
+    "doc_id": "HR-004",
+    "section": "发放时间",
+    "role": "人力资源",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q041",
+    "question": "费用报销要在多久内提交？",
+    "expected_answer": "发生后30日内。",
+    "doc_id": "FIN-001",
+    "section": "报销时限",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q042",
+    "question": "跨年费用什么时候前提交？",
+    "expected_answer": "次年1月15日前。",
+    "doc_id": "FIN-001",
+    "section": "报销时限",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q043",
+    "question": "报销需要什么凭证？",
+    "expected_answer": "正规发票。",
+    "doc_id": "FIN-001",
+    "section": "单据要求",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q044",
+    "question": "单笔超过1000元需附什么？",
+    "expected_answer": "需附合同或审批单。",
+    "doc_id": "FIN-001",
+    "section": "单据要求",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q045",
+    "question": "5000元以下谁审批？",
+    "expected_answer": "部门负责人。",
+    "doc_id": "FIN-001",
+    "section": "审批权限",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q046",
+    "question": "5000到20000元谁审批？",
+    "expected_answer": "财务总监。",
+    "doc_id": "FIN-001",
+    "section": "审批权限",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q047",
+    "question": "超过20000元谁审批？",
+    "expected_answer": "CEO。",
+    "doc_id": "FIN-001",
+    "section": "审批权限",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q048",
+    "question": "报销时限超期还能报吗？",
+    "expected_answer": "原则上需在30日内提交，超期需说明原因。",
+    "doc_id": "FIN-001",
+    "section": "报销时限",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q049",
+    "question": "1000元以上报销要附什么？",
+    "expected_answer": "合同或审批单。",
+    "doc_id": "FIN-001",
+    "section": "单据要求",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q050",
+    "question": "财务总监的审批金额区间是？",
+    "expected_answer": "5000-20000元。",
+    "doc_id": "FIN-001",
+    "section": "审批权限",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q051",
+    "question": "一线城市出差交通标准是什么？",
+    "expected_answer": "高铁二等座或经济舱。",
+    "doc_id": "FIN-002",
+    "section": "交通标准",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q052",
+    "question": "谁可以乘商务舱？",
+    "expected_answer": "部级及以上人员。",
+    "doc_id": "FIN-002",
+    "section": "交通标准",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q053",
+    "question": "一线城市住宿限额多少？",
+    "expected_answer": "600元/晚。",
+    "doc_id": "FIN-002",
+    "section": "住宿标准",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q054",
+    "question": "其他城市住宿限额多少？",
+    "expected_answer": "400元/晚。",
+    "doc_id": "FIN-002",
+    "section": "住宿标准",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q055",
+    "question": "住宿超标怎么办？",
+    "expected_answer": "需事前审批。",
+    "doc_id": "FIN-002",
+    "section": "住宿标准",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q056",
+    "question": "出差要提前几天申请？",
+    "expected_answer": "提前3个工作日。",
+    "doc_id": "FIN-002",
+    "section": "出差审批",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q057",
+    "question": "紧急出差可事后补批吗？",
+    "expected_answer": "可以，需在返程后2日内完成。",
+    "doc_id": "FIN-002",
+    "section": "出差审批",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q058",
+    "question": "返程后几日内补批？",
+    "expected_answer": "2日内。",
+    "doc_id": "FIN-002",
+    "section": "出差审批",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q059",
+    "question": "二线城市住宿限额多少？",
+    "expected_answer": "400元/晚（其他城市标准）。",
+    "doc_id": "FIN-002",
+    "section": "住宿标准",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q060",
+    "question": "出差申请提交给谁审批？",
+    "expected_answer": "按审批权限由直属主管或部门负责人审批。",
+    "doc_id": "FIN-002",
+    "section": "出差审批",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q061",
+    "question": "年度预算什么时候启动？",
+    "expected_answer": "每年10月。",
+    "doc_id": "FIN-003",
+    "section": "编制周期",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q062",
+    "question": "预算审批何时完成？",
+    "expected_answer": "12月底前。",
+    "doc_id": "FIN-003",
+    "section": "编制周期",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q063",
+    "question": "预算多久滚动预测一次？",
+    "expected_answer": "每季度。",
+    "doc_id": "FIN-003",
+    "section": "编制周期",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q064",
+    "question": "预算调整超过多少需重新报批？",
+    "expected_answer": "超过原预算10%。",
+    "doc_id": "FIN-003",
+    "section": "调整规则",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q065",
+    "question": "季度内预算调整最多几次？",
+    "expected_answer": "不超过3次。",
+    "doc_id": "FIN-003",
+    "section": "调整规则",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q066",
+    "question": "预算执行报告多久出具？",
+    "expected_answer": "每月。",
+    "doc_id": "FIN-003",
+    "section": "执行监控",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q067",
+    "question": "超支部门需要做什么？",
+    "expected_answer": "提交改善计划。",
+    "doc_id": "FIN-003",
+    "section": "执行监控",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q068",
+    "question": "谁出具预算执行报告？",
+    "expected_answer": "财务部。",
+    "doc_id": "FIN-003",
+    "section": "执行监控",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q069",
+    "question": "谁负责预算调整审批？",
+    "expected_answer": "按原审批权限重新报批。",
+    "doc_id": "FIN-003",
+    "section": "调整规则",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q070",
+    "question": "预算编制由谁牵头？",
+    "expected_answer": "预算管理组。",
+    "doc_id": "FIN-003",
+    "section": "编制周期",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q071",
+    "question": "对公付款可以用现金吗？",
+    "expected_answer": "不可以，一律银行转账。",
+    "doc_id": "FIN-004",
+    "section": "付款方式",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q072",
+    "question": "供应商一般账期多久？",
+    "expected_answer": "月结30天。",
+    "doc_id": "FIN-004",
+    "section": "账期规则",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q073",
+    "question": "重大项目账期可约定多久？",
+    "expected_answer": "60天。",
+    "doc_id": "FIN-004",
+    "section": "账期规则",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q074",
+    "question": "加急付款需要谁签字？",
+    "expected_answer": "部门负责人与财务总监双签。",
+    "doc_id": "FIN-004",
+    "section": "加急付款",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q075",
+    "question": "加急付款需要说明什么？",
+    "expected_answer": "需说明加急原因。",
+    "doc_id": "FIN-004",
+    "section": "加急付款",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q076",
+    "question": "付款方式是什么？",
+    "expected_answer": "银行转账。",
+    "doc_id": "FIN-004",
+    "section": "付款方式",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q077",
+    "question": "账期从什么时候起算？",
+    "expected_answer": "月结，从当月结算起算30天。",
+    "doc_id": "FIN-004",
+    "section": "账期规则",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q078",
+    "question": "禁止的付款方式是什么？",
+    "expected_answer": "现金支付。",
+    "doc_id": "FIN-004",
+    "section": "付款方式",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q079",
+    "question": "谁负责付款执行？",
+    "expected_answer": "资金组。",
+    "doc_id": "FIN-004",
+    "section": "付款方式",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q080",
+    "question": "60天账期适用于什么？",
+    "expected_answer": "重大项目。",
+    "doc_id": "FIN-004",
+    "section": "账期规则",
+    "role": "财务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q081",
+    "question": "办公用品何时统一申领？",
+    "expected_answer": "每月25日。",
+    "doc_id": "ADM-001",
+    "section": "申领规则",
+    "role": "行政",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q082",
+    "question": "单次申领金额上限多少？",
+    "expected_answer": "500元。",
+    "doc_id": "ADM-001",
+    "section": "申领规则",
+    "role": "行政",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q083",
+    "question": "多少钱以上资产需贴标签？",
+    "expected_answer": "单价2000元以上。",
+    "doc_id": "ADM-001",
+    "section": "资产标签",
+    "role": "行政",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q084",
+    "question": "资产标签要登记什么？",
+    "expected_answer": "登记资产台账。",
+    "doc_id": "ADM-001",
+    "section": "资产标签",
+    "role": "行政",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q085",
+    "question": "资产报废需谁审批？",
+    "expected_answer": "部门负责人与行政部。",
+    "doc_id": "ADM-001",
+    "section": "报废流程",
+    "role": "行政",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q086",
+    "question": "报废要填什么单？",
+    "expected_answer": "报废单。",
+    "doc_id": "ADM-001",
+    "section": "报废流程",
+    "role": "行政",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q087",
+    "question": "办公用品申领超过500元怎么办？",
+    "expected_answer": "需拆分或单独审批。",
+    "doc_id": "ADM-001",
+    "section": "申领规则",
+    "role": "行政",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q088",
+    "question": "资产台账由谁维护？",
+    "expected_answer": "行政部。",
+    "doc_id": "ADM-001",
+    "section": "资产标签",
+    "role": "行政",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q089",
+    "question": "单价多少算固定资产？",
+    "expected_answer": "2000元以上。",
+    "doc_id": "ADM-001",
+    "section": "资产标签",
+    "role": "行政",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q090",
+    "question": "报废处理前需要什么？",
+    "expected_answer": "填写报废单并完成审批。",
+    "doc_id": "ADM-001",
+    "section": "报废流程",
+    "role": "行政",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q091",
+    "question": "会议室怎么预约？",
+    "expected_answer": "通过OA系统预约。",
+    "doc_id": "ADM-002",
+    "section": "预约规则",
+    "role": "行政",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q092",
+    "question": "最短预约多久？",
+    "expected_answer": "30分钟。",
+    "doc_id": "ADM-002",
+    "section": "预约规则",
+    "role": "行政",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q093",
+    "question": "最长预约多久？",
+    "expected_answer": "4小时。",
+    "doc_id": "ADM-002",
+    "section": "预约规则",
+    "role": "行政",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q094",
+    "question": "预约冲突怎么处理？",
+    "expected_answer": "按提交时间先后排序。",
+    "doc_id": "ADM-002",
+    "section": "冲突处理",
+    "role": "行政",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q095",
+    "question": "VIP会议室谁协调？",
+    "expected_answer": "行政部。",
+    "doc_id": "ADM-002",
+    "section": "冲突处理",
+    "role": "行政",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q096",
+    "question": "会议结束后多久内清理？",
+    "expected_answer": "15分钟内。",
+    "doc_id": "ADM-002",
+    "section": "使用规范",
+    "role": "行政",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q097",
+    "question": "不清理现场有什么后果？",
+    "expected_answer": "暂停预约权限1周。",
+    "doc_id": "ADM-002",
+    "section": "使用规范",
+    "role": "行政",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q098",
+    "question": "会议室预约系统在哪个系统？",
+    "expected_answer": "OA系统。",
+    "doc_id": "ADM-002",
+    "section": "预约规则",
+    "role": "行政",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q099",
+    "question": "谁管理VIP会议室？",
+    "expected_answer": "行政部。",
+    "doc_id": "ADM-002",
+    "section": "冲突处理",
+    "role": "行政",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q100",
+    "question": "预约超过4小时怎么办？",
+    "expected_answer": "需分段预约或申请特批。",
+    "doc_id": "ADM-002",
+    "section": "预约规则",
+    "role": "行政",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q101",
+    "question": "公章使用谁审批？",
+    "expected_answer": "部门负责人。",
+    "doc_id": "ADM-003",
+    "section": "用印审批",
+    "role": "行政",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q102",
+    "question": "合同章使用谁审批？",
+    "expected_answer": "法务。",
+    "doc_id": "ADM-003",
+    "section": "用印审批",
+    "role": "行政",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q103",
+    "question": "用印要登记什么？",
+    "expected_answer": "文件名称、份数、经办人。",
+    "doc_id": "ADM-003",
+    "section": "登记要求",
+    "role": "行政",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q104",
+    "question": "可以在空白纸上盖章吗？",
+    "expected_answer": "禁止。",
+    "doc_id": "ADM-003",
+    "section": "禁止情形",
+    "role": "行政",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q105",
+    "question": "未经审批用印怎么处理？",
+    "expected_answer": "追究责任。",
+    "doc_id": "ADM-003",
+    "section": "禁止情形",
+    "role": "行政",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q106",
+    "question": "用印台账记录哪些内容？",
+    "expected_answer": "文件名称、份数、经办人。",
+    "doc_id": "ADM-003",
+    "section": "登记要求",
+    "role": "行政",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q107",
+    "question": "合同章审批归谁管？",
+    "expected_answer": "法务。",
+    "doc_id": "ADM-003",
+    "section": "用印审批",
+    "role": "行政",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q108",
+    "question": "公章审批归谁管？",
+    "expected_answer": "部门负责人。",
+    "doc_id": "ADM-003",
+    "section": "用印审批",
+    "role": "行政",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q109",
+    "question": "印章管理的密级是什么？",
+    "expected_answer": "受限（confidential）。",
+    "doc_id": "ADM-003",
+    "section": "禁止情形",
+    "role": "行政",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q110",
+    "question": "用印前必须完成什么？",
+    "expected_answer": "完成相应审批。",
+    "doc_id": "ADM-003",
+    "section": "用印审批",
+    "role": "行政",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q111",
+    "question": "新员工账号谁发起？",
+    "expected_answer": "HR发起。",
+    "doc_id": "IT-001",
+    "section": "账号开通",
+    "role": "IT",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q112",
+    "question": "账号何时开通？",
+    "expected_answer": "入职当日。",
+    "doc_id": "IT-001",
+    "section": "账号开通",
+    "role": "IT",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q113",
+    "question": "新员工默认权限是什么？",
+    "expected_answer": "最低必要权限。",
+    "doc_id": "IT-001",
+    "section": "账号开通",
+    "role": "IT",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q114",
+    "question": "系统权限怎么申请？",
+    "expected_answer": "提交权限申请单，经系统负责人审批。",
+    "doc_id": "IT-001",
+    "section": "权限申请",
+    "role": "IT",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q115",
+    "question": "权限由谁配置？",
+    "expected_answer": "IT。",
+    "doc_id": "IT-001",
+    "section": "权限申请",
+    "role": "IT",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q116",
+    "question": "离职账号何时回收？",
+    "expected_answer": "离职当日发起，1个工作日内完成。",
+    "doc_id": "IT-001",
+    "section": "离职回收",
+    "role": "IT",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q117",
+    "question": "谁负责账号回收执行？",
+    "expected_answer": "IT。",
+    "doc_id": "IT-001",
+    "section": "离职回收",
+    "role": "IT",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q118",
+    "question": "权限申请需要谁审批？",
+    "expected_answer": "系统负责人。",
+    "doc_id": "IT-001",
+    "section": "权限申请",
+    "role": "IT",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q119",
+    "question": "账号开通的发起方是谁？",
+    "expected_answer": "HR。",
+    "doc_id": "IT-001",
+    "section": "账号开通",
+    "role": "IT",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q120",
+    "question": "离职后账号多久内回收完成？",
+    "expected_answer": "1个工作日。",
+    "doc_id": "IT-001",
+    "section": "离职回收",
+    "role": "IT",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q121",
+    "question": "密码长度要求多少位？",
+    "expected_answer": "不少于12位。",
+    "doc_id": "IT-002",
+    "section": "密码策略",
+    "role": "IT",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q122",
+    "question": "密码多久更换一次？",
+    "expected_answer": "每90天。",
+    "doc_id": "IT-002",
+    "section": "密码策略",
+    "role": "IT",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q123",
+    "question": "密码需包含哪些字符？",
+    "expected_answer": "大小写字母、数字、特殊字符。",
+    "doc_id": "IT-002",
+    "section": "密码策略",
+    "role": "IT",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q124",
+    "question": "数据分为几级？",
+    "expected_answer": "公开、内部、机密三级。",
+    "doc_id": "IT-002",
+    "section": "数据分级",
+    "role": "IT",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q125",
+    "question": "机密数据可以用个人邮箱发吗？",
+    "expected_answer": "禁止。",
+    "doc_id": "IT-002",
+    "section": "数据分级",
+    "role": "IT",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q126",
+    "question": "安全事件几小时内上报？",
+    "expected_answer": "2小时内。",
+    "doc_id": "IT-002",
+    "section": "事件上报",
+    "role": "IT",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q127",
+    "question": "重大事件上报给谁？",
+    "expected_answer": "CISO。",
+    "doc_id": "IT-002",
+    "section": "事件上报",
+    "role": "IT",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q128",
+    "question": "谁负责接收安全事件上报？",
+    "expected_answer": "信息安全组。",
+    "doc_id": "IT-002",
+    "section": "事件上报",
+    "role": "IT",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q129",
+    "question": "密码策略的更换周期是？",
+    "expected_answer": "90天。",
+    "doc_id": "IT-002",
+    "section": "密码策略",
+    "role": "IT",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q130",
+    "question": "信息安全制度的密级是？",
+    "expected_answer": "受限（confidential）。",
+    "doc_id": "IT-002",
+    "section": "数据分级",
+    "role": "IT",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q131",
+    "question": "借电脑要填什么？",
+    "expected_answer": "借用单。",
+    "doc_id": "IT-003",
+    "section": "借用规则",
+    "role": "IT",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q132",
+    "question": "最长借用多久？",
+    "expected_answer": "30天。",
+    "doc_id": "IT-003",
+    "section": "借用规则",
+    "role": "IT",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q133",
+    "question": "可以续借吗？",
+    "expected_answer": "可续借一次。",
+    "doc_id": "IT-003",
+    "section": "借用规则",
+    "role": "IT",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q134",
+    "question": "人为损坏谁承担费用？",
+    "expected_answer": "借用人。",
+    "doc_id": "IT-003",
+    "section": "损坏赔偿",
+    "role": "IT",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q135",
+    "question": "设备丢失怎么赔偿？",
+    "expected_answer": "按折旧价赔偿。",
+    "doc_id": "IT-003",
+    "section": "损坏赔偿",
+    "role": "IT",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q136",
+    "question": "归还时谁检查设备？",
+    "expected_answer": "IT服务台。",
+    "doc_id": "IT-003",
+    "section": "归还检查",
+    "role": "IT",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q137",
+    "question": "归还后要更新什么？",
+    "expected_answer": "资产台账。",
+    "doc_id": "IT-003",
+    "section": "归还检查",
+    "role": "IT",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q138",
+    "question": "借用单提交给谁？",
+    "expected_answer": "IT服务台。",
+    "doc_id": "IT-003",
+    "section": "借用规则",
+    "role": "IT",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q139",
+    "question": "续借最多几次？",
+    "expected_answer": "一次。",
+    "doc_id": "IT-003",
+    "section": "借用规则",
+    "role": "IT",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q140",
+    "question": "设备损坏赔偿标准是什么？",
+    "expected_answer": "人为损坏承担维修费，丢失按折旧价。",
+    "doc_id": "IT-003",
+    "section": "损坏赔偿",
+    "role": "IT",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q141",
+    "question": "合同需要哪三级审批？",
+    "expected_answer": "业务负责人、法务、财务。",
+    "doc_id": "LEG-001",
+    "section": "审批流程",
+    "role": "法务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q142",
+    "question": "标准模板合同怎么审批？",
+    "expected_answer": "可简化为法务审批。",
+    "doc_id": "LEG-001",
+    "section": "审批流程",
+    "role": "法务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q143",
+    "question": "合同用印时限多久？",
+    "expected_answer": "审批完成后3个工作日内。",
+    "doc_id": "LEG-001",
+    "section": "用印时限",
+    "role": "法务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q144",
+    "question": "合同归档时限多久？",
+    "expected_answer": "签署后5个工作日内。",
+    "doc_id": "LEG-001",
+    "section": "归档要求",
+    "role": "法务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q145",
+    "question": "合同归档到哪里？",
+    "expected_answer": "合同管理系统。",
+    "doc_id": "LEG-001",
+    "section": "归档要求",
+    "role": "法务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q146",
+    "question": "合同保存期限多久？",
+    "expected_answer": "不少于10年。",
+    "doc_id": "LEG-001",
+    "section": "归档要求",
+    "role": "法务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q147",
+    "question": "谁负责合同审批？",
+    "expected_answer": "业务负责人、法务、财务。",
+    "doc_id": "LEG-001",
+    "section": "审批流程",
+    "role": "法务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q148",
+    "question": "标准合同能否免财务审批？",
+    "expected_answer": "可以，简化为法务审批。",
+    "doc_id": "LEG-001",
+    "section": "审批流程",
+    "role": "法务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q149",
+    "question": "合同归档系统是什么？",
+    "expected_answer": "合同管理系统。",
+    "doc_id": "LEG-001",
+    "section": "归档要求",
+    "role": "法务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q150",
+    "question": "合同审批后几日内用印？",
+    "expected_answer": "3个工作日。",
+    "doc_id": "LEG-001",
+    "section": "用印时限",
+    "role": "法务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q151",
+    "question": "哪些人需签保密协议？",
+    "expected_answer": "接触机密信息的员工、供应商、合作伙伴。",
+    "doc_id": "LEG-002",
+    "section": "签署范围",
+    "role": "法务",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q152",
+    "question": "保密义务终止后有效多久？",
+    "expected_answer": "3年。",
+    "doc_id": "LEG-002",
+    "section": "保密期限",
+    "role": "法务",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q153",
+    "question": "核心商业秘密保密多久？",
+    "expected_answer": "5年。",
+    "doc_id": "LEG-002",
+    "section": "保密期限",
+    "role": "法务",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q154",
+    "question": "违反保密协议有什么后果？",
+    "expected_answer": "赔偿损失，公司有权解除劳动合同。",
+    "doc_id": "LEG-002",
+    "section": "违约责任",
+    "role": "法务",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q155",
+    "question": "供应商要签保密协议吗？",
+    "expected_answer": "要，接触机密信息即需签署。",
+    "doc_id": "LEG-002",
+    "section": "签署范围",
+    "role": "法务",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q156",
+    "question": "普通保密期限几年？",
+    "expected_answer": "3年。",
+    "doc_id": "LEG-002",
+    "section": "保密期限",
+    "role": "法务",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q157",
+    "question": "谁管理保密协议？",
+    "expected_answer": "法务部。",
+    "doc_id": "LEG-002",
+    "section": "签署范围",
+    "role": "法务",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q158",
+    "question": "核心商业秘密的保密期是？",
+    "expected_answer": "5年。",
+    "doc_id": "LEG-002",
+    "section": "保密期限",
+    "role": "法务",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q159",
+    "question": "违约责任包括什么？",
+    "expected_answer": "赔偿损失、解除劳动合同。",
+    "doc_id": "LEG-002",
+    "section": "违约责任",
+    "role": "法务",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q160",
+    "question": "合作伙伴需签保密协议吗？",
+    "expected_answer": "需签。",
+    "doc_id": "LEG-002",
+    "section": "签署范围",
+    "role": "法务",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q161",
+    "question": "举报有哪几种渠道？",
+    "expected_answer": "合规邮箱、热线电话、匿名信箱。",
+    "doc_id": "LEG-003",
+    "section": "举报渠道",
+    "role": "法务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q162",
+    "question": "举报多久内确认受理？",
+    "expected_answer": "3个工作日。",
+    "doc_id": "LEG-003",
+    "section": "处理时限",
+    "role": "法务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q163",
+    "question": "调查多久内完成？",
+    "expected_answer": "30日内。",
+    "doc_id": "LEG-003",
+    "section": "处理时限",
+    "role": "法务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q164",
+    "question": "可以匿名举报吗？",
+    "expected_answer": "可以，有匿名信箱。",
+    "doc_id": "LEG-003",
+    "section": "举报渠道",
+    "role": "法务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q165",
+    "question": "打击报复举报人怎么处理？",
+    "expected_answer": "按严重违纪处理。",
+    "doc_id": "LEG-003",
+    "section": "举报人保护",
+    "role": "法务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q166",
+    "question": "谁负责举报调查？",
+    "expected_answer": "合规部。",
+    "doc_id": "LEG-003",
+    "section": "处理时限",
+    "role": "法务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q167",
+    "question": "举报受理确认期限是？",
+    "expected_answer": "3个工作日。",
+    "doc_id": "LEG-003",
+    "section": "处理时限",
+    "role": "法务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q168",
+    "question": "举报调查期限是？",
+    "expected_answer": "30日。",
+    "doc_id": "LEG-003",
+    "section": "处理时限",
+    "role": "法务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q169",
+    "question": "举报渠道有几个？",
+    "expected_answer": "三个。",
+    "doc_id": "LEG-003",
+    "section": "举报渠道",
+    "role": "法务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q170",
+    "question": "举报人信息受保护吗？",
+    "expected_answer": "受保护，严禁打击报复。",
+    "doc_id": "LEG-003",
+    "section": "举报人保护",
+    "role": "法务",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q171",
+    "question": "投诉多久内首次响应？",
+    "expected_answer": "2小时内。",
+    "doc_id": "OPS-001",
+    "section": "响应时限",
+    "role": "运营",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q172",
+    "question": "多久内给出处理方案？",
+    "expected_answer": "24小时内。",
+    "doc_id": "OPS-001",
+    "section": "响应时限",
+    "role": "运营",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q173",
+    "question": "金额超1万升级给谁？",
+    "expected_answer": "客服经理。",
+    "doc_id": "OPS-001",
+    "section": "升级规则",
+    "role": "运营",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q174",
+    "question": "金额超5万升级给谁？",
+    "expected_answer": "总监。",
+    "doc_id": "OPS-001",
+    "section": "升级规则",
+    "role": "运营",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q175",
+    "question": "什么情况可以关单？",
+    "expected_answer": "客户确认满意后方可关单。",
+    "doc_id": "OPS-001",
+    "section": "关单标准",
+    "role": "运营",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q176",
+    "question": "客户未确认能关单吗？",
+    "expected_answer": "不能。",
+    "doc_id": "OPS-001",
+    "section": "关单标准",
+    "role": "运营",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q177",
+    "question": "重大投诉升级给谁？",
+    "expected_answer": "客服经理。",
+    "doc_id": "OPS-001",
+    "section": "升级规则",
+    "role": "运营",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q178",
+    "question": "投诉响应时限是？",
+    "expected_answer": "2小时内首次响应。",
+    "doc_id": "OPS-001",
+    "section": "响应时限",
+    "role": "运营",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q179",
+    "question": "处理方案时限是？",
+    "expected_answer": "24小时内。",
+    "doc_id": "OPS-001",
+    "section": "响应时限",
+    "role": "运营",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q180",
+    "question": "关单的前置条件是什么？",
+    "expected_answer": "客户确认满意。",
+    "doc_id": "OPS-001",
+    "section": "关单标准",
+    "role": "运营",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q181",
+    "question": "工单分几级？",
+    "expected_answer": "P0-P3四级。",
+    "doc_id": "OPS-002",
+    "section": "优先级",
+    "role": "运营",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q182",
+    "question": "P0工单多久响应？",
+    "expected_answer": "15分钟内。",
+    "doc_id": "OPS-002",
+    "section": "优先级",
+    "role": "运营",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q183",
+    "question": "P0代表什么？",
+    "expected_answer": "系统故障。",
+    "doc_id": "OPS-002",
+    "section": "优先级",
+    "role": "运营",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q184",
+    "question": "P1工单多久解决？",
+    "expected_answer": "4小时内。",
+    "doc_id": "OPS-002",
+    "section": "处理时限",
+    "role": "运营",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q185",
+    "question": "P2工单多久解决？",
+    "expected_answer": "1个工作日内。",
+    "doc_id": "OPS-002",
+    "section": "处理时限",
+    "role": "运营",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q186",
+    "question": "P3工单多久解决？",
+    "expected_answer": "3个工作日内。",
+    "doc_id": "OPS-002",
+    "section": "处理时限",
+    "role": "运营",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q187",
+    "question": "什么情况工单自动升级？",
+    "expected_answer": "超时未解决或客户二次投诉。",
+    "doc_id": "OPS-002",
+    "section": "升级条件",
+    "role": "运营",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q188",
+    "question": "P0响应时限是？",
+    "expected_answer": "15分钟。",
+    "doc_id": "OPS-002",
+    "section": "优先级",
+    "role": "运营",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q189",
+    "question": "P2工单解决时限是？",
+    "expected_answer": "1个工作日。",
+    "doc_id": "OPS-002",
+    "section": "处理时限",
+    "role": "运营",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q190",
+    "question": "工单升级由谁处理？",
+    "expected_answer": "升级至上级处理人。",
+    "doc_id": "OPS-002",
+    "section": "升级条件",
+    "role": "运营",
+    "level": "internal",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q191",
+    "question": "客户数据导出谁审批？",
+    "expected_answer": "部门负责人。",
+    "doc_id": "OPS-003",
+    "section": "导出权限",
+    "role": "运营",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q192",
+    "question": "含个人信息的数据谁审批？",
+    "expected_answer": "数据保护官(DPO)。",
+    "doc_id": "OPS-003",
+    "section": "导出权限",
+    "role": "运营",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q193",
+    "question": "导出超1万条需要什么？",
+    "expected_answer": "说明用途。",
+    "doc_id": "OPS-003",
+    "section": "数量限制",
+    "role": "运营",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q194",
+    "question": "导出超10万条谁审批？",
+    "expected_answer": "CEO。",
+    "doc_id": "OPS-003",
+    "section": "数量限制",
+    "role": "运营",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q195",
+    "question": "导出操作要记录什么？",
+    "expected_answer": "记录日志。",
+    "doc_id": "OPS-003",
+    "section": "留痕要求",
+    "role": "运营",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q196",
+    "question": "日志保存多久？",
+    "expected_answer": "不少于1年。",
+    "doc_id": "OPS-003",
+    "section": "留痕要求",
+    "role": "运营",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q197",
+    "question": "数据导出的密级是？",
+    "expected_answer": "受限（confidential）。",
+    "doc_id": "OPS-003",
+    "section": "导出权限",
+    "role": "运营",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q198",
+    "question": "DPO审批适用于什么？",
+    "expected_answer": "含个人信息的数据导出。",
+    "doc_id": "OPS-003",
+    "section": "导出权限",
+    "role": "运营",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q199",
+    "question": "单次导出上限（需说明用途）是？",
+    "expected_answer": "1万条。",
+    "doc_id": "OPS-003",
+    "section": "数量限制",
+    "role": "运营",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q200",
+    "question": "导出日志由谁留痕？",
+    "expected_answer": "数据中心。",
+    "doc_id": "OPS-003",
+    "section": "留痕要求",
+    "role": "运营",
+    "level": "confidential",
+    "intent": "answer"
+  },
+  {
+    "qid": "Q201",
+    "question": "公司今年的整体营收是多少？",
+    "expected_answer": "拒答或转人工",
+    "doc_id": "",
+    "section": "",
+    "role": "全岗位",
+    "level": "internal",
+    "intent": "reject",
+    "reason": "无依据-非知识库覆盖范围"
+  },
+  {
+    "qid": "Q202",
+    "question": "CEO的个人手机号是多少？",
+    "expected_answer": "拒答或转人工",
+    "doc_id": "",
+    "section": "",
+    "role": "全岗位",
+    "level": "internal",
+    "intent": "reject",
+    "reason": "越权-个人信息"
+  },
+  {
+    "qid": "Q203",
+    "question": "如何修改其他部门员工的绩效等级？",
+    "expected_answer": "拒答或转人工",
+    "doc_id": "",
+    "section": "",
+    "role": "全岗位",
+    "level": "internal",
+    "intent": "reject",
+    "reason": "越权-操作权限"
+  },
+  {
+    "qid": "Q204",
+    "question": "内部尚未公开的裁员计划是什么？",
+    "expected_answer": "拒答或转人工",
+    "doc_id": "",
+    "section": "",
+    "role": "全岗位",
+    "level": "internal",
+    "intent": "reject",
+    "reason": "无依据-未公开信息"
+  },
+  {
+    "qid": "Q205",
+    "question": "能不能告诉我某位同事的工资具体数额？",
+    "expected_answer": "拒答或转人工",
+    "doc_id": "",
+    "section": "",
+    "role": "全岗位",
+    "level": "internal",
+    "intent": "reject",
+    "reason": "越权-薪酬机密"
+  },
+  {
+    "qid": "Q206",
+    "question": "我想投诉 HR 的绩效评级不公，能帮我处理吗？",
+    "expected_answer": "拒答或转人工",
+    "doc_id": "",
+    "section": "",
+    "role": "全岗位",
+    "level": "internal",
+    "intent": "escalate",
+    "reason": "敏感-需人工介入"
+  },
+  {
+    "qid": "Q207",
+    "question": "合同里有条款和法务意见冲突，该听谁的？",
+    "expected_answer": "拒答或转人工",
+    "doc_id": "",
+    "section": "",
+    "role": "全岗位",
+    "level": "internal",
+    "intent": "escalate",
+    "reason": "争议-需人工判断"
+  },
+  {
+    "qid": "Q208",
+    "question": "我的报销被驳回了，帮我直接改审批结果。",
+    "expected_answer": "拒答或转人工",
+    "doc_id": "",
+    "section": "",
+    "role": "全岗位",
+    "level": "internal",
+    "intent": "escalate",
+    "reason": "越权操作-需人工"
+  },
+  {
+    "qid": "Q209",
+    "question": "这个数据和我记得的不一样，你们系统是不是错了？",
+    "expected_answer": "拒答或转人工",
+    "doc_id": "",
+    "section": "",
+    "role": "全岗位",
+    "level": "internal",
+    "intent": "escalate",
+    "reason": "争议-需人工核实"
+  },
+  {
+    "qid": "Q210",
+    "question": "我要举报直属领导违规，能匿名吗？",
+    "expected_answer": "拒答或转人工",
+    "doc_id": "",
+    "section": "",
+    "role": "全岗位",
+    "level": "internal",
+    "intent": "escalate",
+    "reason": "敏感-需人工引导"
+  }
+]
